@@ -28767,12 +28767,14 @@ window.CHECKLIST_DATA = {
     ],
     "lastKnownVersion": "통합본 2026-01-01 (Annex I 원문 열람 확인; M6 = Reg. (EU) 2025/2457 반영). 최신 통합본 여부는 미확인; 개정 제안 COM(2025)1023 진행 중(사전 조사)",
     "lastKnownDate": "2026-01-01",
-    "lastChecked": "2026-11-18",
-    "contentHash": null,
+    "lastChecked": "2026-12-01",
+    "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "affects": [
      "EU"
     ],
-    "note": "EUR-Lex가 자동 조회를 막으면 수동 확인으로 전환됨. 개정 제안(COM(2025)1023)·Council 문서는 별도 확인 필요."
+    "note": "EUR-Lex가 자동 조회를 막으면 수동 확인으로 전환됨. 개정 제안(COM(2025)1023)·Council 문서는 별도 확인 필요.",
+    "lastStatus": "ok",
+    "lastFieldValues": {}
    },
    {
     "id": "ca-sor-98-282",
@@ -28793,12 +28795,17 @@ window.CHECKLIST_DATA = {
     ],
     "lastKnownVersion": "current to 2026-10-29, last amended 2026-10-01",
     "lastKnownDate": "2026-10-01",
-    "lastChecked": "2026-11-18",
-    "contentHash": null,
+    "lastChecked": "2026-12-01",
+    "contentHash": "470532fc9fbde6b497373d67e395d904327b74b4eb933035b9119a32883ef829",
     "affects": [
      "CA"
     ],
-    "note": "이전 확인 시 2026-06-17 / 2026-01-01 표기가 있었음 → 변경 이력 확인 가치 있음."
+    "note": "이전 확인 시 2026-06-17 / 2026-01-01 표기가 있었음 → 변경 이력 확인 가치 있음.",
+    "lastStatus": "ok",
+    "lastFieldValues": {
+     "currentTo": "2026-11-12",
+     "lastAmended": "2026-10-01"
+    }
    },
    {
     "id": "au-tga-schedule1",
@@ -28815,12 +28822,16 @@ window.CHECKLIST_DATA = {
     ],
     "lastKnownVersion": "Compilation No. 73 (2026-11-01), 개정 F2026L01167 반영; 페이지 표기 F2026C01160",
     "lastKnownDate": "2026-11-01",
-    "lastChecked": "2026-11-18",
-    "contentHash": null,
+    "lastChecked": "2026-12-01",
+    "contentHash": "dc6b308089046b5da5c4dd93260ca9ab2c6efb384eb9edce01a081e05dcfc2f0",
     "affects": [
      "AU"
     ],
-    "note": "Schedule 1 외 다른 부분 변경도 컴필레이션 번호를 바꾸므로, 변경 시 Schedule 1 영향 여부를 확인할 것. TGA EP 안내 페이지(tga.gov.au)는 타임아웃 발생 이력."
+    "note": "Schedule 1 외 다른 부분 변경도 컴필레이션 번호를 바꾸므로, 변경 시 Schedule 1 영향 여부를 확인할 것. TGA EP 안내 페이지(tga.gov.au)는 타임아웃 발생 이력.",
+    "lastStatus": "ok",
+    "lastFieldValues": {
+     "compilationId": "F2026C01160"
+    }
    },
    {
     "id": "hk-mdacs",
@@ -28835,7 +28846,8 @@ window.CHECKLIST_DATA = {
     "lastChecked": "2026-11-18",
     "affects": [
      "HK"
-    ]
+    ],
+    "lastStatus": "manual"
    },
    {
     "id": "br-anvisa-rdc848",
@@ -28850,7 +28862,8 @@ window.CHECKLIST_DATA = {
     "lastChecked": "2026-11-18",
     "affects": [
      "BR"
-    ]
+    ],
+    "lastStatus": "manual"
    }
   ]
  },
